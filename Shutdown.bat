@@ -1,0 +1,1 @@
+shutdown /s /t 5 /c "The computer will shut down within 5 seconds."
